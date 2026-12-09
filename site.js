@@ -55,3 +55,14 @@ var FORMSPREE_ID = "mrpkezal";
     });
   });
 })();
+
+/* Preselect the topic on the contact page, e.g. /contact?type=Sponsorship%20or%20partnership */
+(function () {
+  var sel = document.querySelector("select[name=inquiry_type]");
+  if (!sel) return;
+  var wanted = new URLSearchParams(window.location.search).get("type");
+  if (!wanted) return;
+  for (var i = 0; i < sel.options.length; i++) {
+    if (sel.options[i].value === wanted) { sel.selectedIndex = i; break; }
+  }
+})();
