@@ -45,7 +45,7 @@ var FORMSPREE_ID = "mrpkezal";
           }
         })
         .catch(function () {
-          msg.innerHTML = 'Something went wrong. Please email us at <a href="mailto:cadyfoxagency@gmail.com">cadyfoxagency@gmail.com</a>.';
+          msg.innerHTML = 'Something went wrong. Please try again in a minute, or message us on Instagram at <a href="https://www.instagram.com/everwestreggaefest" target="_blank" rel="noopener">@everwestreggaefest</a>.';
           msg.className = "form-msg err";
         })
         .then(function () {
@@ -62,7 +62,8 @@ var FORMSPREE_ID = "mrpkezal";
   if (!radios.length) return;
   var wanted = new URLSearchParams(window.location.search).get("type");
   if (!wanted) return;
-  radios.forEach(function (r) { if (r.value === wanted) { r.checked = true; } });
+  wanted = wanted.toLowerCase();
+  radios.forEach(function (r) { if (r.value.toLowerCase().indexOf(wanted) === 0) { r.checked = true; } });
 })();
 
 /* Live countdown: <div class="cd" data-countdown="2027-01-02T19:00:00-08:00"> with [data-u="d|h|m|s"] */
@@ -137,4 +138,12 @@ var FORMSPREE_ID = "mrpkezal";
       });
     }
   });
+})();
+
+(function () {
+  try {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.bend-svg, .scene-svg').forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+    }
+  } catch (e) {}
 })();

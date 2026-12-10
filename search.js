@@ -1,6 +1,9 @@
 /* Simple on-site search. To add a page, add one line to INDEX. */
 (function () {
   var INDEX = [
+    ["Where to Eat", "/where-to-eat", "Local food and drink picks for EverWest weekend in Bend, Oregon. Coming soon.", "food eat restaurants dining drink breweries where to eat bend"],
+    ["Things to Do", "/things-to-do", "Ideas for making a weekend of it in Bend, Oregon. Coming soon.", "things to do activities hikes attractions weekend bend"],
+    ["Where to Stay", "/where-to-stay", "Lodging and places to stay for EverWest weekend in Bend, Oregon. Coming soon.", "hotel lodging stay hotels airbnb camping accommodation where to stay bend"],
     ["Home", "/", "EverWest Reggae Fest in Bend, Oregon. June 2027, The Road to EverWest and how to join the fam.", "home festival bend oregon reggae"],
     ["EverWest Reggae Fest 2027", "/everwest-2027", "The June 2027 festival in Bend, Oregon. Details coming soon.", "june 2027 festival main event lineup headliners dates"],
     ["EverWest 2027: questions answered", "/everwest-2027#faq", "When and where it is, tickets, music, vendors, volunteers and sponsors.", "faq questions tickets when where location venue camping"],
@@ -10,6 +13,9 @@
     ["Vendor application", "/vendors", "Makers, food, art and local craft. Apply to be part of EverWest.", "vendor vendors apply booth market craft food art makers"],
     ["Official art competition", "/art-competition", "Get your art featured on the official EverWest festival posters and merch.", "art competition contest artist poster merch design illustrator submit"],
     ["Volunteer sign up", "/volunteers", "Help make the magic happen. Join the crew.", "volunteer volunteers crew help staff"],
+    ["Lodging partner inquiry", "/where-to-stay#partner", "Hotels, lodges and vacation rentals: partner with EverWest weekend.", "partner lodging hotel sponsor business inquiry"],
+    ["Food and drink partner inquiry", "/where-to-eat#partner", "Restaurants, breweries, cafes and food trucks: partner with EverWest weekend.", "partner restaurant brewery food drink sponsor business inquiry"],
+    ["Activity partner inquiry", "/things-to-do#partner", "Outfitters, tours, rentals and attractions: partner with EverWest weekend.", "partner activity outfitter tour rental sponsor business inquiry"],
     ["Sponsors and partners", "/sponsors", "Partner with an independent, community driven festival.", "sponsor sponsors partner partnership brand"],
     ["Contact", "/contact", "General questions, artist inquiries and sponsorship contact.", "contact email inquiry artist booking press media question"],
     ["Join the email list", "/#signup", "Get lineup drops and early ticket info first.", "email list newsletter signup subscribe updates"],

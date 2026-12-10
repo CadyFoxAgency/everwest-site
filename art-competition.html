@@ -32,46 +32,61 @@
     <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <ul class="menu" id="menu">
       <li><a href="/">Home</a></li>
-      <li><a href="/everwest-2027"><span class="n-long">EverWest Reggae Fest </span><span class="n-short">EverWest </span>2027</a></li>
-      <li><a href="/everwest-2027#faq">FAQ</a></li>
-      <li><a href="/road-to-everwest">Road to EverWest</a></li>
-      <li><a href="/vendors">Vendors</a></li>
-      <li><a href="/volunteers">Volunteer</a></li>
-      <li><a href="/sponsors">Sponsors</a></li>
-      <li><a href="/art-competition" class="active">Art Contest</a></li>
+      <li class="has-sub"><a href="/everwest-2027">Events</a>
+        <ul class="sub">
+          <li><a href="/everwest-2027">EverWest Reggae Fest 2027</a></li>
+          <li><a href="/road-to-everwest">The Road to EverWest</a></li>
+        </ul>
+      </li>
+      <li class="has-sub"><a href="/where-to-stay">Plan Your Trip</a>
+        <ul class="sub">
+          <li><a href="/where-to-stay">Where to Stay</a></li>
+          <li><a href="/where-to-eat">Where to Eat</a></li>
+          <li><a href="/things-to-do">Things to Do</a></li>
+        </ul>
+      </li>
+      <li class="has-sub"><a href="/#fam" class="active">Get Involved</a>
+        <ul class="sub">
+          <li><a href="/vendors">Vendors</a></li>
+          <li><a href="/volunteers">Volunteer</a></li>
+          <li><a href="/sponsors">Sponsors</a></li>
+          <li><a href="/art-competition" class="active">Art Contest</a></li>
+        </ul>
+      </li>
       <li><a href="/contact">Contact</a></li>
+      <li><a href="/everwest-2027#faq">FAQ</a></li>
       <li class="m-only"><a href="/search">Search</a></li>
       <li class="nav-social">
-        <a class="soc" href="/search" aria-label="Search the site"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></a>
+        <form class="nav-search" action="/search" method="get" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search the site" autocomplete="off"><button type="submit" aria-label="Search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></button></form>
         <a class="soc" href="https://www.instagram.com/everwestreggaefest" target="_blank" rel="noopener" aria-label="EverWest Reggae Fest on Instagram"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
         <a class="soc" href="https://www.facebook.com/everwestreggaefest" target="_blank" rel="noopener" aria-label="EverWest Reggae Fest on Facebook"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
       </li>
     </ul>
   </div>
 </nav>
-<header class="page-head">
-  <p class="eyebrow">Official art competition</p>
+<header class="page-head ph-art ph-photo"><i class="ph-veil" aria-hidden="true"></i><i class="ph-glow" aria-hidden="true"></i>
+  <p class="eyebrow">Calling all artists</p>
   <h1 class="display">Your Art. <span>Our Fest.</span></h1>
-  <p>EverWest is built by and for the Pacific Northwest reggae lovin fam, and now the art can be too. Create art for the fest and see it on our official festival posters and merch.</p>
+  <p>Draw it. Paint it. Print it. The artwork that wins becomes the face of EverWest Reggae Fest, on our official festival poster and merch. Come make something loud, bold and unforgettable.</p>
 </header>
 
 <section class="section">
   <div class="narrow">
     <p class="eyebrow">Art and community</p>
-    <h2 class="display">The fam makes the fest</h2>
+    <h2 class="display art-title">The fam <span>makes the fest</span></h2>
     <p class="lead">EverWest Reggae Fest is an independent, community driven festival, so it only makes sense that the art comes from the community too. The official EverWest Art Competition invites artists, illustrators, designers and makers from Bend, Central Oregon and across the Pacific Northwest to create the artwork that represents the fest.</p>
     <p class="lead">Think mountains, high desert sunsets, big trees, live reggae and good people coming together. If your art captures that feeling, we want to see it.</p>
   </div>
   <div class="wide">
-    <div class="cards">
-      <div class="card"><h3 class="display">Official posters</h3><p>Winning art is featured on the official EverWest Reggae Fest festival posters.</p></div>
-      <div class="card"><h3 class="display">Official merch</h3><p>Your art goes beyond the poster and onto official EverWest merch the fam will wear and keep.</p></div>
-      <div class="card"><h3 class="display">Part of the fam</h3><p>Join the artists, musicians and music lovers building EverWest in Bend, Oregon.</p></div>
+    <div class="cards art-cards">
+      <div class="card"><span class="card-ico"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M5 16l5-5 4 4 2-2 3 3"/><circle cx="15" cy="8" r="1.5"/></svg></span><h3 class="display">Official posters</h3><p>Winning art is featured on the official EverWest Reggae Fest festival posters.</p></div>
+      <div class="card"><span class="card-ico"><svg viewBox="0 0 24 24"><path d="M8 3L3 6l2 4 3-1v12h8V9l3 1 2-4-5-3c-.5 2-2 3-4 3s-3.500-1-4-3z"/></svg></span><h3 class="display">Official merch</h3><p>Your art goes beyond the poster and onto official EverWest merch the fam will wear and keep.</p></div>
+      <div class="card"><span class="card-ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.500-9-9.500C1.500 7 5 4 8 5.500c1.800.9 3 2.500 4 4 1-1.500 2.200-3.100 4-4C19 4 22.500 7 21 11.500 19 16.500 12 21 12 21z"/></svg></span><h3 class="display">Part of the fam</h3><p>Join the artists, musicians and music lovers building EverWest in Bend, Oregon.</p></div>
     </div>
   </div>
 </section>
 
-<section class="section pine">
+<section class="section how-sec">
   <div class="narrow">
     <p class="eyebrow">How it works</p>
     <h2 class="display">Four easy steps</h2>
@@ -133,6 +148,9 @@
     <a href="/">Home</a>
     <a href="/everwest-2027">EverWest 2027</a>
     <a href="/road-to-everwest">Road to EverWest</a>
+    <a href="/where-to-stay">Where to Stay</a>
+    <a href="/where-to-eat">Where to Eat</a>
+    <a href="/things-to-do">Things to Do</a>
     <a href="/vendors">Vendors</a>
     <a href="/volunteers">Volunteer</a>
     <a href="/sponsors">Sponsors</a>

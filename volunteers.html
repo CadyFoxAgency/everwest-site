@@ -32,25 +32,40 @@
     <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <ul class="menu" id="menu">
       <li><a href="/">Home</a></li>
-      <li><a href="/everwest-2027"><span class="n-long">EverWest Reggae Fest </span><span class="n-short">EverWest </span>2027</a></li>
-      <li><a href="/everwest-2027#faq">FAQ</a></li>
-      <li><a href="/road-to-everwest">Road to EverWest</a></li>
-      <li><a href="/vendors">Vendors</a></li>
-      <li><a href="/volunteers" class="active">Volunteer</a></li>
-      <li><a href="/sponsors">Sponsors</a></li>
-      <li><a href="/art-competition">Art Contest</a></li>
+      <li class="has-sub"><a href="/everwest-2027">Events</a>
+        <ul class="sub">
+          <li><a href="/everwest-2027">EverWest Reggae Fest 2027</a></li>
+          <li><a href="/road-to-everwest">The Road to EverWest</a></li>
+        </ul>
+      </li>
+      <li class="has-sub"><a href="/where-to-stay">Plan Your Trip</a>
+        <ul class="sub">
+          <li><a href="/where-to-stay">Where to Stay</a></li>
+          <li><a href="/where-to-eat">Where to Eat</a></li>
+          <li><a href="/things-to-do">Things to Do</a></li>
+        </ul>
+      </li>
+      <li class="has-sub"><a href="/#fam" class="active">Get Involved</a>
+        <ul class="sub">
+          <li><a href="/vendors">Vendors</a></li>
+          <li><a href="/volunteers" class="active">Volunteer</a></li>
+          <li><a href="/sponsors">Sponsors</a></li>
+          <li><a href="/art-competition">Art Contest</a></li>
+        </ul>
+      </li>
       <li><a href="/contact">Contact</a></li>
+      <li><a href="/everwest-2027#faq">FAQ</a></li>
       <li class="m-only"><a href="/search">Search</a></li>
       <li class="nav-social">
-        <a class="soc" href="/search" aria-label="Search the site"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></a>
+        <form class="nav-search" action="/search" method="get" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search the site" autocomplete="off"><button type="submit" aria-label="Search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></button></form>
         <a class="soc" href="https://www.instagram.com/everwestreggaefest" target="_blank" rel="noopener" aria-label="EverWest Reggae Fest on Instagram"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
         <a class="soc" href="https://www.facebook.com/everwestreggaefest" target="_blank" rel="noopener" aria-label="EverWest Reggae Fest on Facebook"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
       </li>
     </ul>
   </div>
 </nav>
-<header class="page-head">
-  <p class="eyebrow">EverWest Reggae Fest | June 2027</p>
+<header class="page-head ph-volunteers"><i class="ph-glow" aria-hidden="true"></i>
+  <p class="eyebrow">EverWest Reggae Fest<small>June 2027</small></p>
   <h1 class="display">Volunteer <span>Sign Up</span></h1>
   <p>EverWest is built by and for the Pacific Northwest reggae fam. Give your time, be part of the crew, and help make it happen.</p>
 </header>
@@ -104,6 +119,9 @@
     <a href="/">Home</a>
     <a href="/everwest-2027">EverWest 2027</a>
     <a href="/road-to-everwest">Road to EverWest</a>
+    <a href="/where-to-stay">Where to Stay</a>
+    <a href="/where-to-eat">Where to Eat</a>
+    <a href="/things-to-do">Things to Do</a>
     <a href="/vendors">Vendors</a>
     <a href="/volunteers">Volunteer</a>
     <a href="/sponsors">Sponsors</a>
