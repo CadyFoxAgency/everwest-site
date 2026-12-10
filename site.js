@@ -66,3 +66,26 @@ var FORMSPREE_ID = "mrpkezal";
     if (sel.options[i].value === wanted) { sel.selectedIndex = i; break; }
   }
 })();
+
+/* Countdown, e.g. <p data-countdown="2027-01-02T19:00:00-08:00"></p> */
+(function () {
+  document.querySelectorAll("[data-countdown]").forEach(function (el) {
+    var target = new Date(el.getAttribute("data-countdown"));
+    var ms = target - new Date();
+    if (isNaN(ms) || ms <= 0) { el.style.display = "none"; return; }
+    var days = Math.ceil(ms / 86400000);
+    el.textContent = days > 1 ? days + " days to go" : "Happening very soon";
+  });
+})();
+
+/* Gentle fade-in as sections scroll into view */
+(function () {
+  if (!("IntersectionObserver" in window)) { return; }
+  var els = document.querySelectorAll(".section .narrow, .section .wide > *, .card, .pillar, .lu, .rf-grid, .road-art, .form-card, .legal");
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  els.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
+})();
