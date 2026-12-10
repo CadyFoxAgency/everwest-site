@@ -498,19 +498,113 @@ footer .brand img { height: auto; width: min(300px, 72vw); }
 .fam-title .ft-2 { font-size: clamp(5rem, 20vw, 10rem); }
 .fam2 .fam-head .lead { background: none; padding: 0; display: block; margin: 22px auto 0; max-width: 620px; color: rgba(244,232,196,.9); font-weight: 400; }
 .fam2 .fam-head::after { content: ""; display: block; width: 72px; height: 3px; background: var(--gold); margin: 28px auto 0; border-radius: 2px; }
-.fam-cards { gap: 28px; margin-top: 56px; }
-.fam-card, .fam-card:nth-child(n) { transform: none; background: rgba(255,255,255,.05); border: 1px solid rgba(242,173,31,.45); border-radius: 6px; box-shadow: none; padding: 44px 28px 32px; align-items: flex-start; text-align: left; backdrop-filter: blur(2px); }
-.fam-card:hover { transform: translateY(-4px); background: rgba(255,255,255,.09); border-color: var(--gold); }
-.fam-ic { position: static; transform: none; width: 54px; height: 54px; background: none; border: 2px solid var(--gold); box-shadow: none; margin-bottom: 18px; }
-.fam-ic svg { stroke: var(--gold); width: 26px; height: 26px; }
-.fam-card h3 { color: #f4e8c4; font-size: 1.9rem; }
-.fam-card p { color: rgba(244,232,196,.85); }
-.fam-card .btn.pine { background: transparent; color: var(--gold); border: 0; border-bottom: 2px solid var(--gold); border-radius: 0; box-shadow: none; padding: 4px 0; letter-spacing: .16em; }
-.fam-card .btn.pine::after { content: " \2192"; }
-.fam-card .btn.pine:hover { transform: none; color: #fff; border-color: #fff; }
-@media (max-width: 860px) { .fam-cards { gap: 18px; } .fam-card { padding: 34px 24px 28px; } }
 
 /* three sisters page break */
 .fam2-ridge svg { height: clamp(130px, 21vw, 300px); }
 .section.fam2 { padding-bottom: clamp(200px, 24vw, 330px); }
 .section.follow-cta { background: linear-gradient(180deg, var(--night), var(--night2)); }
+
+.fam-card p { color: var(--ink); }
+.fam-card h3 { color: var(--pine); }
+
+/* ===== v7: bright Oregon sunset vibe, brand type everywhere ===== */
+:root { --sunset: linear-gradient(180deg, #1f4a8f 0%, #5b4ea6 24%, #d9559a 50%, #ff8f5a 72%, #ffcf6a 94%); }
+.display { font-family: "Lilita One", "Arial Black", sans-serif; text-transform: none; letter-spacing: .01em; font-weight: 400; }
+h2.display { font-size: clamp(2.3rem, 5.6vw, 3.7rem); line-height: 1.04; }
+h3.display { font-size: clamp(1.5rem, 3vw, 1.9rem); }
+.eyebrow { color: var(--pine); }
+.pine .eyebrow, .dark .eyebrow, .night .eyebrow, .follow-cta .eyebrow { color: var(--gold); }
+.soon-kicker, .search-results em { color: var(--pine); }
+.faq-list summary::after { color: var(--pine); }
+.form-card::before { background: linear-gradient(90deg, var(--gold), #ff8f5a, #d9559a, #5b4ea6); }
+/* sunset page heads */
+.page-head { position: relative; overflow: hidden; border-bottom: 0; padding: 84px 24px 170px; background:
+    radial-gradient(ellipse 70% 60% at 50% 100%, rgba(255,246,190,.95) 0, rgba(255,214,110,.55) 38%, rgba(255,214,110,0) 70%),
+    radial-gradient(circle at 10% 38%, rgba(255,70,160,.35), rgba(255,70,160,0) 38%),
+    radial-gradient(circle at 92% 30%, rgba(60,200,235,.32), rgba(60,200,235,0) 36%),
+    repeating-conic-gradient(from 0deg at 50% 112%, rgba(255,255,255,.12) 0 5deg, rgba(255,255,255,0) 5deg 10deg),
+    var(--sunset); }
+.page-head::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: clamp(90px, 13vw, 160px); background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath fill=%22%237a5aa8%22 opacity=%22.55%22 d=%22M0%2C160 L0%2C110 L120%2C92 L240%2C112 L360%2C84 L1080%2C96 L1200%2C78 L1320%2C100 L1440%2C86 L1440%2C160Z%22/%3E%3Cpath fill=%22%232b3a85%22 d=%22M0%2C160 L0%2C104 L150%2C96 L290%2C110 L420%2C86 L520%2C52 L560%2C70 L610%2C40 L650%2C64 L700%2C90 L760%2C100 L820%2C66 L860%2C30 L900%2C60 L960%2C92 L1060%2C100 L1180%2C84 L1300%2C104 L1440%2C92 L1440%2C160Z%22/%3E%3Cpath fill=%22%23ffe9c2%22 d=%22M520%2C52 L548%2C64 L535%2C60 L525%2C72 L514%2C60Z M610%2C40 L632%2C56 L620%2C52 L612%2C64 L602%2C54Z M860%2C30 L886%2C50 L872%2C46 L862%2C60 L850%2C48Z%22/%3E%3Cpath fill=%22%230a2342%22 d=%22M-10%2C150 L-1%2C121 L8%2C150 Z M5%2C150 L13%2C124 L21%2C150 Z M20%2C150 L29%2C113 L39%2C150 Z M35%2C150 L44%2C126 L53%2C150 Z M46%2C150 L54%2C113 L62%2C150 Z M61%2C150 L68%2C121 L76%2C150 Z M77%2C150 L86%2C113 L95%2C150 Z M92%2C150 L100%2C113 L109%2C150 Z M108%2C150 L115%2C124 L123%2C150 Z M124%2C150 L134%2C124 L144%2C150 Z M139%2C150 L148%2C116 L158%2C150 Z M150%2C150 L160%2C107 L170%2C150 Z M161%2C150 L171%2C123 L181%2C150 Z M176%2C150 L184%2C127 L192%2C150 Z M187%2C150 L195%2C120 L204%2C150 Z M202%2C150 L211%2C116 L221%2C150 Z M216%2C150 L225%2C116 L235%2C150 Z M231%2C150 L238%2C114 L246%2C150 Z M244%2C150 L251%2C125 L258%2C150 Z M256%2C150 L263%2C113 L271%2C150 Z M269%2C150 L277%2C107 L286%2C150 Z M285%2C150 L293%2C119 L302%2C150 Z M300%2C150 L309%2C116 L318%2C150 Z M313%2C150 L322%2C111 L331%2C150 Z M327%2C150 L334%2C110 L342%2C150 Z M340%2C150 L347%2C107 L354%2C150 Z M353%2C150 L362%2C109 L372%2C150 Z M369%2C150 L378%2C123 L388%2C150 Z M382%2C150 L391%2C111 L400%2C150 Z M397%2C150 L406%2C125 L416%2C150 Z M413%2C150 L422%2C122 L432%2C150 Z M428%2C150 L436%2C120 L444%2C150 Z M439%2C150 L447%2C126 L456%2C150 Z M455%2C150 L462%2C113 L469%2C150 Z M468%2C150 L476%2C126 L485%2C150 Z M480%2C150 L488%2C128 L496%2C150 Z M494%2C150 L504%2C115 L514%2C150 Z M505%2C150 L514%2C127 L523%2C150 Z M520%2C150 L528%2C127 L537%2C150 Z M536%2C150 L544%2C110 L552%2C150 Z M551%2C150 L560%2C120 L569%2C150 Z M563%2C150 L571%2C127 L579%2C150 Z M574%2C150 L581%2C126 L588%2C150 Z M589%2C150 L596%2C111 L603%2C150 Z M601%2C150 L609%2C115 L617%2C150 Z M616%2C150 L623%2C120 L631%2C150 Z M632%2C150 L642%2C127 L652%2C150 Z M645%2C150 L653%2C118 L661%2C150 Z M657%2C150 L665%2C116 L674%2C150 Z M671%2C150 L679%2C112 L688%2C150 Z M687%2C150 L696%2C109 L706%2C150 Z M702%2C150 L711%2C125 L720%2C150 Z M717%2C150 L725%2C120 L734%2C150 Z M733%2C150 L740%2C106 L748%2C150 Z M746%2C150 L754%2C115 L762%2C150 Z M761%2C150 L770%2C119 L779%2C150 Z M774%2C150 L784%2C128 L794%2C150 Z M788%2C150 L796%2C110 L804%2C150 Z M799%2C150 L808%2C116 L817%2C150 Z M814%2C150 L821%2C108 L829%2C150 Z M825%2C150 L834%2C108 L844%2C150 Z M838%2C150 L846%2C114 L854%2C150 Z M854%2C150 L863%2C117 L872%2C150 Z M870%2C150 L879%2C120 L889%2C150 Z M884%2C150 L893%2C128 L902%2C150 Z M895%2C150 L902%2C107 L909%2C150 Z M908%2C150 L917%2C120 L927%2C150 Z M922%2C150 L931%2C119 L940%2C150 Z M937%2C150 L944%2C118 L952%2C150 Z M950%2C150 L958%2C123 L966%2C150 Z M963%2C150 L971%2C109 L979%2C150 Z M976%2C150 L983%2C116 L990%2C150 Z M987%2C150 L996%2C110 L1006%2C150 Z M1003%2C150 L1011%2C124 L1019%2C150 Z M1018%2C150 L1027%2C121 L1037%2C150 Z M1031%2C150 L1039%2C121 L1047%2C150 Z M1043%2C150 L1051%2C107 L1060%2C150 Z M1059%2C150 L1066%2C106 L1073%2C150 Z M1070%2C150 L1078%2C109 L1086%2C150 Z M1083%2C150 L1093%2C107 L1103%2C150 Z M1095%2C150 L1105%2C114 L1115%2C150 Z M1107%2C150 L1115%2C126 L1123%2C150 Z M1123%2C150 L1130%2C108 L1138%2C150 Z M1138%2C150 L1146%2C114 L1154%2C150 Z M1150%2C150 L1157%2C125 L1164%2C150 Z M1165%2C150 L1173%2C122 L1181%2C150 Z M1180%2C150 L1190%2C123 L1200%2C150 Z M1193%2C150 L1203%2C118 L1213%2C150 Z M1209%2C150 L1219%2C126 L1229%2C150 Z M1224%2C150 L1233%2C117 L1242%2C150 Z M1236%2C150 L1244%2C115 L1252%2C150 Z M1251%2C150 L1259%2C120 L1268%2C150 Z M1264%2C150 L1272%2C108 L1281%2C150 Z M1277%2C150 L1286%2C115 L1295%2C150 Z M1291%2C150 L1299%2C127 L1308%2C150 Z M1303%2C150 L1310%2C122 L1317%2C150 Z M1317%2C150 L1326%2C109 L1335%2C150 Z M1331%2C150 L1340%2C111 L1350%2C150 Z M1343%2C150 L1352%2C127 L1362%2C150 Z M1357%2C150 L1366%2C107 L1376%2C150 Z M1372%2C150 L1381%2C119 L1390%2C150 Z M1385%2C150 L1395%2C121 L1405%2C150 Z M1396%2C150 L1404%2C110 L1412%2C150 Z M1407%2C150 L1414%2C121 L1421%2C150 Z M1418%2C150 L1427%2C106 L1436%2C150 Z M1430%2C150 L1439%2C115 L1448%2C150 Z M1441%2C150 L1449%2C128 L1458%2C150 Z M1457%2C150 L1464%2C125 L1472%2C150 Z%22/%3E%3Crect x=%220%22 y=%22148%22 width=%221440%22 height=%2214%22 fill=%22%230a2342%22/%3E%3C/svg%3E") bottom/100% 100% no-repeat; }
+.page-head > * { position: relative; z-index: 1; }
+.page-head h1 { font-family: "Lilita One", "Arial Black", sans-serif; font-weight: 400; text-transform: none; letter-spacing: .01em; color: #fff3d6; -webkit-text-stroke: 9px #1a1a4a; paint-order: stroke fill; text-shadow: 0 5px 0 #1a1a4a, 0 14px 28px rgba(26,26,74,.35); font-size: clamp(2.9rem, 8.4vw, 5.4rem); }
+.page-head h1 span { color: var(--gold); }
+.page-head p { color: #fff8e6; text-shadow: 0 2px 10px rgba(26,26,74,.65); }
+.page-head .eyebrow { color: #fff3d6; text-shadow: 0 2px 8px rgba(26,26,74,.6); }
+body .page-head + .section { border-top: 6px solid var(--gold); }
+/* join the fam sky */
+.section.fam2 { background:
+    var(--noise),
+    radial-gradient(ellipse 70% 55% at 50% 100%, rgba(255,246,190,.95) 0, rgba(255,214,110,.5) 40%, rgba(255,214,110,0) 72%),
+    radial-gradient(circle at 8% 34%, rgba(255,70,160,.38), rgba(255,70,160,0) 36%),
+    radial-gradient(circle at 94% 26%, rgba(60,200,235,.34), rgba(60,200,235,0) 34%),
+    repeating-conic-gradient(from 0deg at 50% 112%, rgba(255,255,255,.13) 0 5deg, rgba(255,255,255,0) 5deg 10deg),
+    var(--sunset); }
+.fam2 .fam-head .lead { background: rgba(18,22,70,.5); padding: 16px 24px; border-radius: 16px; display: inline-block; color: #fff3d6; backdrop-filter: blur(3px); }
+.fam2 .eyebrow { color: #fff3d6; text-shadow: 0 2px 8px rgba(26,26,74,.6); }
+.fam-title .ft-1, .fam-title .ft-2 { -webkit-text-stroke-color: #1a1a4a; text-shadow: 0 5px 0 #1a1a4a, 0 14px 28px rgba(26,26,74,.3); }
+.fam2 .fam-head::after { background: #fff3d6; }
+/* long info bars (date, time, admission, venue) */
+.facts { display: flex; flex-direction: column; gap: 12px; max-width: 780px; margin: 36px auto 0; text-align: left; }
+.fact { display: grid; grid-template-columns: 170px 1fr; align-items: center; gap: 8px 24px; padding: 18px 28px; border: 0; border-left: 6px solid var(--gold); border-radius: 12px; background: rgba(255,255,255,.09); }
+.fact small { font-size: .8rem; letter-spacing: .2em; }
+.fact strong { margin: 0; font-family: "Lilita One", "Arial Black", sans-serif; font-weight: 400; font-size: clamp(1.4rem, 3.4vw, 1.9rem); line-height: 1.2; color: #fff3d6; }
+.fact strong a { font-family: "DM Sans", sans-serif; font-weight: 500; font-size: .95rem; color: var(--gold); text-decoration: underline; }
+@media (max-width: 600px) { .fact { grid-template-columns: 1fr; padding: 16px 20px; } }
+/* branded forms */
+.form-card { background: #fffaf0; border: 2px solid #f1dfae; box-shadow: 0 24px 60px rgba(26,26,74,.18); }
+.form-card h2.display { color: var(--pine); }
+form input[type=text], form input[type=email], form input[type=tel], form select, form textarea { background: #fffdf6; border: 2px solid #ead9a8; border-radius: 14px; padding: 15px 18px; }
+form input:focus, form select:focus, form textarea:focus { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(244,169,31,.28); background: #fff; }
+form label, form legend { color: var(--pine); letter-spacing: .16em; }
+.form-card .btn.gold { width: 100%; padding: 18px 34px; font-size: .9rem; box-shadow: 0 6px 0 #c98a0a, 0 14px 26px rgba(244,169,31,.35); }
+.form-card .btn.gold:hover { transform: translateY(-2px); }
+.chips { border: 0; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.chips legend { float: left; width: 100%; padding: 0; margin-bottom: 12px; }
+.chip { display: inline-block; margin: 0; letter-spacing: 0; text-transform: none; }
+.chip input { position: absolute; opacity: 0; pointer-events: none; }
+.chip span { display: inline-block; padding: 11px 20px; border-radius: 999px; border: 2px solid #ead9a8; background: #fffdf6; color: var(--ink); font-weight: 700; font-size: .92rem; letter-spacing: .02em; cursor: pointer; transition: all .15s; }
+.chip:hover span { border-color: var(--gold); }
+.chip input:checked + span { background: var(--pine); border-color: var(--pine); color: #fff3d6; box-shadow: 0 3px 0 #123324; }
+.chip input:focus-visible + span { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+/* art competition */
+.how { list-style: none; counter-reset: s; max-width: 1000px; margin: 40px auto 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.how li { counter-increment: s; position: relative; background: rgba(255,255,255,.07); border: 1px solid rgba(244,169,31,.5); border-radius: 14px; padding: 58px 22px 24px; text-align: left; }
+.how li::before { content: counter(s); position: absolute; top: -22px; left: 22px; width: 46px; height: 46px; border-radius: 50%; background: var(--gold); color: #123324; font: 400 1.6rem/46px "Lilita One", sans-serif; text-align: center; box-shadow: 0 4px 0 #b8780a; }
+.how b { display: block; font-family: "Lilita One", "Arial Black", sans-serif; font-weight: 400; font-size: 1.4rem; color: #fff3d6; }
+.how span { display: block; margin-top: 8px; color: rgba(255,243,214,.88); font-size: .98rem; line-height: 1.55; }
+@media (max-width: 900px) { .how { grid-template-columns: 1fr 1fr; gap: 34px 18px; } }
+@media (max-width: 560px) { .how { grid-template-columns: 1fr; } }
+.section.pine .share-row { margin-top: 18px; }
+.section.artcall { position: relative; overflow: hidden; color: #fff3d6; padding: 96px 24px; background: var(--noise), radial-gradient(ellipse 50% 70% at 82% 50%, rgba(244,169,31,.28), rgba(244,169,31,0) 70%), linear-gradient(135deg, #1f5a3f 0%, #143d2b 100%); }
+.ac-grid { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; }
+.ac-copy .eyebrow { color: var(--gold); }
+.ac-title { margin-top: 12px; color: #fff3d6; font-size: clamp(2.8rem, 7vw, 5rem); line-height: 1; -webkit-text-stroke: 8px #0a1a13; paint-order: stroke fill; text-shadow: 0 5px 0 #0a1a13; }
+.ac-title span { color: var(--gold); }
+.ac-copy .lead { margin-top: 20px; color: rgba(255,243,214,.92); max-width: 520px; }
+.ac-list { list-style: none; padding: 0; margin: 20px 0 0; }
+.ac-list li { position: relative; padding: 8px 0 8px 30px; font-weight: 700; color: #fff3d6; }
+.ac-list li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); }
+.ac-copy .btns { margin-top: 26px; }
+.ac-art { display: flex; gap: 22px; justify-content: center; align-items: center; }
+.ac-frame { flex: 1; max-width: 250px; border-radius: 10px; }
+.ac-frame img { display: block; width: 100%; height: auto; border: 6px solid #fff3d6; border-radius: 10px; box-shadow: 0 22px 44px rgba(0,0,0,.45); transform: rotate(-3deg); }
+.ac-empty { aspect-ratio: 832 / 1163; border: 4px dashed var(--gold); display: grid; place-items: center; text-align: center; transform: rotate(3deg); background: rgba(255,255,255,.05); }
+.ac-empty span { font: 400 clamp(1.5rem, 3.4vw, 2.2rem)/1.05 "Lilita One", sans-serif; color: var(--gold); }
+@media (max-width: 860px) { .ac-grid { grid-template-columns: 1fr; text-align: center; gap: 40px; } .ac-copy .lead { margin-left: auto; margin-right: auto; } .ac-list { display: inline-block; text-align: left; } .section.artcall { padding: 72px 22px; } }
+
+.ac-copy .btns { justify-content: flex-start; }
+@media (max-width: 860px) { .ac-copy .btns { justify-content: center; } }
+
+/* nav collapses earlier now that there are more links */
+@media (max-width: 1180px) {
+  .nav-toggle { display: inline-block; }
+  .nav-social { display: none; }
+  .menu { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--ink); flex-direction: column; align-items: stretch; gap: 0; padding: 6px 24px 24px; border-bottom: 3px solid var(--gold); }
+  .menu.open { display: flex; }
+  .menu li { border-top: 1px solid rgba(247,240,220,0.14); }
+  .menu a { display: block; padding: 15px 0; border-bottom: 0; }
+  .n-long { display: inline; } .n-short { display: none; } .m-only { display: list-item; }
+}
+.menu a { white-space: nowrap; }
+@media (min-width: 1181px) { .menu { gap: 20px; } .menu a { letter-spacing: .12em; } }

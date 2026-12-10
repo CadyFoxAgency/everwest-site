@@ -8,6 +8,7 @@
     ["Directions to The Commonwealth Pub", "/road-to-everwest", "30 SW Century Dr #100, Bend, OR.", "directions address map parking commonwealth"],
     ["The lineup: Dubb Central, RollWest, Strive Roots", "/road-to-everwest", "Three Central Oregon bands open the road. Tap a logo to visit their Instagram.", "bands lineup dubb central rollwest roll west strive roots music"],
     ["Vendor application", "/vendors", "Makers, food, art and local craft. Apply to be part of EverWest.", "vendor vendors apply booth market craft food art makers"],
+    ["Official art competition", "/art-competition", "Get your art featured on the official EverWest festival posters and merch.", "art competition contest artist poster merch design illustrator submit"],
     ["Volunteer sign up", "/volunteers", "Help make the magic happen. Join the crew.", "volunteer volunteers crew help staff"],
     ["Sponsors and partners", "/sponsors", "Partner with an independent, community driven festival.", "sponsor sponsors partner partnership brand"],
     ["Contact", "/contact", "General questions, artist inquiries and sponsorship contact.", "contact email inquiry artist booking press media question"],
