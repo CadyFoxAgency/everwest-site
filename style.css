@@ -485,3 +485,32 @@ footer .brand img { height: auto; width: min(300px, 72vw); }
 .wb-text b { font-weight: 400; color: var(--gold); }
 .june-place { margin-top: 18px; font-family: "Lilita One", "Arial Black", sans-serif; text-transform: uppercase; letter-spacing: .34em; font-size: clamp(1rem, 3.4vw, 1.6rem); color: #fbf5e4; -webkit-text-stroke: 6px #123324; paint-order: stroke fill; text-shadow: 0 3px 0 #123324; }
 .june-place i { font-style: normal; color: var(--gold); margin: 0 .25em; }
+
+/* join the fam: refined, no emoji, deep night with faint gold rays */
+.section.fam2 { background:
+    var(--noise),
+    radial-gradient(ellipse at 50% 108%, rgba(242,173,31,.30) 0, rgba(242,173,31,0) 55%),
+    repeating-conic-gradient(from 0deg at 50% 112%, #0c2a4d 0 5deg, #0a2342 5deg 10deg); color: var(--cream); }
+.fam2 .eyebrow { color: var(--gold); }
+.fam-title { gap: 0; margin-top: 10px; }
+.fam-title .ft-1, .fam-title .ft-2 { color: #f4e8c4; -webkit-text-stroke: 8px #07162c; paint-order: stroke fill; text-shadow: 0 5px 0 #07162c; text-transform: none; }
+.fam-title .ft-1 { font-size: clamp(1.6rem, 5vw, 2.4rem); text-transform: uppercase; letter-spacing: .3em; color: var(--gold); }
+.fam-title .ft-2 { font-size: clamp(5rem, 20vw, 10rem); }
+.fam2 .fam-head .lead { background: none; padding: 0; display: block; margin: 22px auto 0; max-width: 620px; color: rgba(244,232,196,.9); font-weight: 400; }
+.fam2 .fam-head::after { content: ""; display: block; width: 72px; height: 3px; background: var(--gold); margin: 28px auto 0; border-radius: 2px; }
+.fam-cards { gap: 28px; margin-top: 56px; }
+.fam-card, .fam-card:nth-child(n) { transform: none; background: rgba(255,255,255,.05); border: 1px solid rgba(242,173,31,.45); border-radius: 6px; box-shadow: none; padding: 44px 28px 32px; align-items: flex-start; text-align: left; backdrop-filter: blur(2px); }
+.fam-card:hover { transform: translateY(-4px); background: rgba(255,255,255,.09); border-color: var(--gold); }
+.fam-ic { position: static; transform: none; width: 54px; height: 54px; background: none; border: 2px solid var(--gold); box-shadow: none; margin-bottom: 18px; }
+.fam-ic svg { stroke: var(--gold); width: 26px; height: 26px; }
+.fam-card h3 { color: #f4e8c4; font-size: 1.9rem; }
+.fam-card p { color: rgba(244,232,196,.85); }
+.fam-card .btn.pine { background: transparent; color: var(--gold); border: 0; border-bottom: 2px solid var(--gold); border-radius: 0; box-shadow: none; padding: 4px 0; letter-spacing: .16em; }
+.fam-card .btn.pine::after { content: " \2192"; }
+.fam-card .btn.pine:hover { transform: none; color: #fff; border-color: #fff; }
+@media (max-width: 860px) { .fam-cards { gap: 18px; } .fam-card { padding: 34px 24px 28px; } }
+
+/* three sisters page break */
+.fam2-ridge svg { height: clamp(130px, 21vw, 300px); }
+.section.fam2 { padding-bottom: clamp(200px, 24vw, 330px); }
+.section.follow-cta { background: linear-gradient(180deg, var(--night), var(--night2)); }
