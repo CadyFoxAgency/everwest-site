@@ -318,3 +318,23 @@ footer .credit a { color: var(--gold); }
   .brand .bw { font-size: 1.6rem; }
 }
 @media (max-width: 860px) { .compact .band-ig { display: none; } .compact .band-name { padding-bottom: 12px; } }
+
+/* ---- follow and share ---- */
+.section.follow-cta { background: linear-gradient(180deg, var(--night2), var(--night)); color: var(--cream); }
+.follow-cta h2.display { color: var(--gold); }
+.follow-cta .eyebrow { color: var(--gold); }
+.share-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 18px; }
+.share-msg { min-height: 1.4em; margin-top: 12px; color: var(--frost); font-weight: 700; font-size: 0.9rem; }
+footer .credit-agency { display: inline-block; margin-top: 4px; font-weight: 700; letter-spacing: 0.08em; }
+
+button.btn { font-family: inherit; }
+button.btn.line-light { color: var(--cream); }
+button.btn.line-light:hover, button.btn.line-light:focus-visible { background: var(--cream); color: var(--ink); }
+
+.faq-list { max-width: 760px; margin: 34px auto 0; text-align: left; }
+.faq-list details { border-bottom: 1px solid rgba(15,36,27,0.2); padding: 18px 4px; }
+.faq-list summary { cursor: pointer; font-weight: 700; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; color: var(--rust); font-size: 1.4rem; line-height: 1; }
+.faq-list details[open] summary::after { content: "\2212"; }
+.faq-list p { margin-top: 10px; }

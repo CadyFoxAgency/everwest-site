@@ -89,3 +89,36 @@ var FORMSPREE_ID = "mrpkezal";
   }, { threshold: 0.12 });
   els.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
 })();
+
+/* Share buttons: native share sheet on phones, Facebook and copy link everywhere */
+(function () {
+  document.querySelectorAll("[data-share]").forEach(function (box) {
+    var url = "https://www.everwestreggaefest.com/";
+    var title = box.getAttribute("data-share-title") || document.title;
+    var text = box.getAttribute("data-share-text") || "";
+    var msg = box.parentNode.querySelector(".share-msg");
+    function say(t) { if (msg) { msg.textContent = t; setTimeout(function () { msg.textContent = ""; }, 3500); } }
+    var native = box.querySelector("[data-share-native]");
+    var fb = box.querySelector("[data-share-fb]");
+    var copy = box.querySelector("[data-share-copy]");
+    if (fb) { fb.href = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(url); }
+    if (native) {
+      if (!navigator.share) { native.style.display = "none"; }
+      native.addEventListener("click", function () {
+        navigator.share({ title: title, text: text, url: url }).catch(function () {});
+      });
+    }
+    if (copy) {
+      copy.addEventListener("click", function () {
+        function ok() { say("Link copied. Paste it anywhere."); }
+        function fallback() {
+          var t = document.createElement("textarea"); t.value = url; t.setAttribute("readonly", "");
+          t.style.position = "fixed"; t.style.opacity = "0"; document.body.appendChild(t); t.select();
+          try { document.execCommand("copy"); ok(); } catch (e) { say("Copy this link: " + url); }
+          document.body.removeChild(t);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(url).then(ok, fallback); } else { fallback(); }
+      });
+    }
+  });
+})();
