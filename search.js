@@ -1,0 +1,36 @@
+/* Simple on-site search. To add a page, add one line to INDEX. */
+(function () {
+  var INDEX = [
+    ["Home", "/", "EverWest Reggae Fest in Bend, Oregon. June 2027, The Road to EverWest and how to join the fam.", "home festival bend oregon reggae"],
+    ["EverWest Reggae Fest 2027", "/everwest-2027", "The June 2027 festival in Bend, Oregon. Details coming soon.", "june 2027 festival main event lineup headliners dates"],
+    ["EverWest 2027: questions answered", "/everwest-2027#faq", "When and where it is, tickets, music, vendors, volunteers and sponsors.", "faq questions tickets when where location venue camping"],
+    ["The Road to EverWest", "/road-to-everwest", "Free live reggae on Saturday, January 2, 2027 at 7:00 PM at The Commonwealth Pub in Bend.", "road january jan 2 free show commonwealth pub rsvp facebook event"],
+    ["Directions to The Commonwealth Pub", "/road-to-everwest", "30 SW Century Dr #100, Bend, OR.", "directions address map parking commonwealth"],
+    ["The lineup: Dubb Central, RollWest, Strive Roots", "/road-to-everwest", "Three Central Oregon bands open the road. Tap a logo to visit their Instagram.", "bands lineup dubb central rollwest roll west strive roots music"],
+    ["Vendor application", "/vendors", "Makers, food, art and local craft. Apply to be part of EverWest.", "vendor vendors apply booth market craft food art makers"],
+    ["Volunteer sign up", "/volunteers", "Help make the magic happen. Join the crew.", "volunteer volunteers crew help staff"],
+    ["Sponsors and partners", "/sponsors", "Partner with an independent, community driven festival.", "sponsor sponsors partner partnership brand"],
+    ["Contact", "/contact", "General questions, artist inquiries and sponsorship contact.", "contact email inquiry artist booking press media question"],
+    ["Join the email list", "/#signup", "Get lineup drops and early ticket info first.", "email list newsletter signup subscribe updates"],
+    ["Follow and share", "/#spread", "Follow @everwestreggaefest on Instagram and Facebook, or share the site.", "follow instagram facebook social share"],
+    ["Privacy Policy", "/privacy", "How we handle information from signups, applications and forms.", "privacy policy data information terms"]
+  ];
+  var q = document.getElementById("q"), list = document.getElementById("results"), note = document.getElementById("snote");
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
+  function run() {
+    var terms = q.value.toLowerCase().split(/\s+/).filter(Boolean), rows = [];
+    INDEX.forEach(function (it) {
+      if (!terms.length) { rows.push([1, it]); return; }
+      var hay = (it[0] + " " + it[2] + " " + it[3]).toLowerCase(), sc = 0;
+      terms.forEach(function (t) { if (it[0].toLowerCase().indexOf(t) > -1) { sc += 3; } else if (hay.indexOf(t) > -1) { sc += 1; } });
+      if (sc > 0) { rows.push([sc, it]); }
+    });
+    rows.sort(function (a, b) { return b[0] - a[0]; });
+    list.innerHTML = rows.map(function (r) { var it = r[1]; return '<li><a href="' + it[1] + '"><b>' + esc(it[0]) + '</b><span>' + esc(it[2]) + '</span><em>' + esc(it[1] === "/" ? "everwestreggaefest.com" : it[1]) + '</em></a></li>'; }).join("");
+    note.textContent = terms.length && !rows.length ? "No matches yet. Try a simpler word, or use the Contact page and we will help." : "";
+  }
+  var m = /[?&]q=([^&]*)/.exec(location.search);
+  if (m) { q.value = decodeURIComponent(m[1].replace(/\+/g, " ")); }
+  q.addEventListener("input", run); run();
+  if (!m) { q.focus(); }
+})();

@@ -67,15 +67,33 @@ var FORMSPREE_ID = "mrpkezal";
   }
 })();
 
-/* Countdown, e.g. <p data-countdown="2027-01-02T19:00:00-08:00"></p> */
+/* Live countdown: <div class="cd" data-countdown="2027-01-02T19:00:00-08:00"> with [data-u="d|h|m|s"] */
 (function () {
   document.querySelectorAll("[data-countdown]").forEach(function (el) {
     var target = new Date(el.getAttribute("data-countdown"));
-    var ms = target - new Date();
-    if (isNaN(ms) || ms <= 0) { el.style.display = "none"; return; }
-    var days = Math.ceil(ms / 86400000);
-    el.textContent = days > 1 ? days + " days to go" : "Happening very soon";
+    if (isNaN(target)) { el.style.display = "none"; return; }
+    var u = {};
+    ["d", "h", "m", "s"].forEach(function (k) { u[k] = el.querySelector('[data-u="' + k + '"]'); });
+    var t;
+    function pad(n) { return n < 10 ? "0" + n : "" + n; }
+    function tick() {
+      var ms = target - new Date();
+      if (ms <= 0) {
+        if (t) { clearInterval(t); }
+        if (ms < -8 * 3600000) { el.style.display = "none"; }
+        else { el.innerHTML = '<p class="cd-done">It is showtime at The Commonwealth Pub.</p>'; }
+        return;
+      }
+      var s = Math.floor(ms / 1000);
+      if (u.d) { u.d.textContent = pad(Math.floor(s / 86400)); }
+      if (u.h) { u.h.textContent = pad(Math.floor((s % 86400) / 3600)); }
+      if (u.m) { u.m.textContent = pad(Math.floor((s % 3600) / 60)); }
+      if (u.s) { u.s.textContent = pad(s % 60); }
+    }
+    tick();
+    t = setInterval(tick, 1000);
   });
+  document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();
 
 /* Gentle fade-in as sections scroll into view */
