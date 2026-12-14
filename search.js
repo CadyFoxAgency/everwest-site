@@ -1,6 +1,10 @@
 /* Simple on-site search. To add a page, add one line to INDEX. */
 (function () {
   var INDEX = [
+    ["Getting to Bend", "/getting-to-bend", "Road trip and flight guide to Bend, Oregon from Portland, Seattle, Boise and Northern California.", "travel directions drive driving road trip flight fly airport redmond rdm portland seattle tacoma boise idaho washington california bus getting here"],
+    ["2027 PNW Festival Guide", "/pnw-festival-guide", "Oregon and Pacific Northwest music and reggae festivals for 2027.", "festival guide oregon music festivals 2027 pnw reggae washington idaho california summer"],
+    ["Meet the bands", "/road-to-everwest#bands", "Bios for Dubb Central, RollWest and Strive Roots.", "bios bands dubb central rollwest roll west strive roots"],
+    ["The 2027 lineup", "/everwest-2027#lineup", "June 19, 2027 artists will be announced here first.", "lineup headliners headliner artists 2027 announced"],
     ["Where to Eat", "/where-to-eat", "Local food and drink picks for EverWest weekend in Bend, Oregon. Coming soon.", "food eat restaurants dining drink breweries where to eat bend"],
     ["Things to Do", "/things-to-do", "Ideas for making a weekend of it in Bend, Oregon. Coming soon.", "things to do activities hikes attractions weekend bend"],
     ["Where to Stay", "/where-to-stay", "Lodging and places to stay for EverWest weekend in Bend, Oregon. Coming soon.", "hotel lodging stay hotels airbnb camping accommodation where to stay bend"],

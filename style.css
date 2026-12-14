@@ -1041,3 +1041,45 @@ html { scroll-behavior: smooth; }
   @supports (height: 1svh) { .hero img { height: min(calc((100vw - 24px) * 1163 / 832), max(300px, calc(100svh - var(--navh) - var(--bh) - 40px))); } }
   .hero .hero-cta { z-index: 2; }
 }
+
+/* ---------- GUIDE PAGES AND BAND BIOS (Dec 2026) ---------- */
+.page-head h1.h1-long { font-size: clamp(2.3rem, 6vw, 4.2rem); max-width: 1000px; margin-left: auto; margin-right: auto; line-height: 1.04; }
+.prose { max-width: 780px; margin: 0 auto; text-align: left; }
+.prose h2.display { text-align: center; margin-bottom: 22px; }
+.prose p + p { margin-top: 16px; }
+.prose .lead { margin-top: 0; }
+.update-note { font-size: 0.92rem; opacity: 0.82; margin-top: 22px; text-align: center; }
+.prose .update-note { text-align: left; }
+.night .update-note a { color: var(--gold); }
+.section.pine-soft { background: #efe6c9; }
+.guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 40px; text-align: left; }
+.g-card { background: var(--paper); border-radius: 20px; padding: 32px 28px 28px; position: relative; overflow: hidden; box-shadow: 0 14px 40px rgba(15,36,27,0.14); }
+.g-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; background: var(--gold); }
+.g-card h3 { font-family: "Lilita One", "Arial Black", sans-serif; font-weight: 400; font-size: 1.75rem; color: var(--pine); line-height: 1.1; }
+.g-card .g-meta { margin-top: 8px; font-weight: 700; font-size: 0.76rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--rust); }
+.g-card .g-meta + h3 { margin-top: 6px; }
+.g-card p { margin-top: 12px; }
+.g-card ul { margin: 14px 0 0; padding-left: 20px; }
+.g-card li + li { margin-top: 8px; }
+.g-card a { color: var(--pine); font-weight: 700; text-underline-offset: 3px; }
+.g-card .btns { justify-content: flex-start; margin-top: 24px; }
+.g-card.feature { grid-column: 1 / -1; background: linear-gradient(135deg, var(--pine) 0%, #143d2a 100%); color: var(--cream); padding: 40px 38px 36px; }
+.g-card.feature h3 { color: var(--gold); font-size: clamp(2.2rem, 5vw, 3.2rem); }
+.g-card.feature .g-meta { color: var(--gold-soft); }
+.g-card.tba h3 { color: rgba(31,90,63,0.75); }
+.section.region { padding-top: 64px; padding-bottom: 64px; }
+.section.region + .section.region { padding-top: 24px; }
+.tips { list-style: none; margin: 0; padding: 0; }
+.tips li { padding: 16px 0; border-bottom: 1px solid rgba(15,36,27,0.15); }
+.tips li:last-child { border-bottom: 0; }
+.tips a { color: var(--pine); font-weight: 700; }
+.bio-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; max-width: 1120px; margin: 40px auto 0; text-align: left; }
+.section.bios .btns { margin-top: 36px; }
+@media (max-width: 960px) { .bio-grid { grid-template-columns: 1fr; max-width: 600px; } }
+@media (max-width: 700px) { .g-card { padding: 28px 22px 24px; } .g-card.feature { padding: 32px 24px 28px; } .guide-grid { grid-template-columns: 1fr; } }
+.guide-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.facts.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 1000px; }
+.facts.two .fact { grid-template-columns: 150px 1fr; }
+.region .narrow h2.display, .prose h2.display { font-size: clamp(2.2rem, 5vw, 3.2rem); }
+@media (max-width: 860px) { .guide-grid.two, .facts.two { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .facts.two .fact { grid-template-columns: 1fr; } }
