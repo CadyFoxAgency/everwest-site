@@ -1083,3 +1083,8 @@ html { scroll-behavior: smooth; }
 .region .narrow h2.display, .prose h2.display { font-size: clamp(2.2rem, 5vw, 3.2rem); }
 @media (max-width: 860px) { .guide-grid.two, .facts.two { grid-template-columns: 1fr; } }
 @media (max-width: 600px) { .facts.two .fact { grid-template-columns: 1fr; } }
+
+/* Band blurbs on the homepage (Dec 2026) */
+.band-blurbs { margin: 18px 0 20px; display: grid; gap: 10px; }
+.band-blurbs p { margin: 0; font-size: 0.95rem; line-height: 1.55; color: var(--frost); }
+.band-blurbs strong { color: var(--gold-soft); font-weight: 700; }
