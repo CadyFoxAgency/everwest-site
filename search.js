@@ -14,6 +14,7 @@
     ["The Road to EverWest", "/road-to-everwest", "Free live reggae on Saturday, January 2, 2027 at 7:00 PM at The Commonwealth Pub in Bend.", "road january jan 2 free show commonwealth pub rsvp facebook event"],
     ["Directions to The Commonwealth Pub", "/road-to-everwest", "30 SW Century Dr #100, Bend, OR.", "directions address map parking commonwealth"],
     ["The lineup: Dubb Central, RollWest, Strive Roots", "/road-to-everwest", "Three Central Oregon bands open the road. Tap a logo to visit their Instagram.", "bands lineup dubb central rollwest roll west strive roots music"],
+    ["Performer submissions", "/performers", "Bands, DJs, fire performers and dancers. Submit your act to perform at EverWest.", "perform performers performer artist artists band bands musician musicians music dj djs selector submit submission submissions play booking book agent epk fire flow dancer dancers lineup apply"],
     ["Vendor application", "/vendors", "Makers, food, art and local craft. Apply to be part of EverWest.", "vendor vendors apply booth market craft food art makers"],
     ["Official art competition", "/art-competition", "Get your art featured on the official EverWest festival posters and merch.", "art competition contest artist poster merch design illustrator submit"],
     ["Volunteer sign up", "/volunteers", "Help make the magic happen. Join the crew.", "volunteer volunteers crew help staff"],
