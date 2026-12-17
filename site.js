@@ -1,10 +1,8 @@
 /* ============================================================
-   EverWest Reggae Fest: one setting to change.
-   Paste your Formspree form ID between the quotes below.
-   (It is the letters and numbers at the end of your Formspree
-   form link, after /f/ )
+   EverWest Reggae Fest: site scripts.
+   Forms post to /api/submit (api/submit.js), which emails the
+   festival inbox through Gmail. Settings live in Vercel.
    ============================================================ */
-var FORMSPREE_ID = "mrpkezal";
 
 /* Mobile menu */
 (function () {
@@ -30,10 +28,19 @@ var FORMSPREE_ID = "mrpkezal";
       button.disabled = true;
       button.textContent = "Sending...";
       msg.className = "form-msg";
-      fetch("https://formspree.io/f/" + FORMSPREE_ID, {
+      var payload = {};
+      new FormData(form).forEach(function (value, key) {
+        if (typeof value !== "string") { return; }
+        if (Object.prototype.hasOwnProperty.call(payload, key)) {
+          payload[key] = [].concat(payload[key], value);
+        } else {
+          payload[key] = value;
+        }
+      });
+      fetch("/api/submit", {
         method: "POST",
-        body: new FormData(form),
-        headers: { Accept: "application/json" }
+        body: JSON.stringify(payload),
+        headers: { "Content-Type": "application/json", Accept: "application/json" }
       })
         .then(function (res) {
           if (res.ok) {

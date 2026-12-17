@@ -1,0 +1,12 @@
+{
+  "name": "everwest-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EverWest Reggae Fest website",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}
