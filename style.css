@@ -1107,3 +1107,15 @@ html { scroll-behavior: smooth; }
 @media (max-width: 1180px) { .fam-cards { grid-template-columns: repeat(2, 1fr); max-width: 760px; } }
 @media (max-width: 860px) { .fam-cards { grid-template-columns: 1fr; max-width: 460px; } .fam-card:nth-child(n) { transform: none; } }
 @media (min-width: 1181px) { .fam-card .btn { white-space: nowrap; padding-left: 22px; padding-right: 22px; font-size: .78rem; letter-spacing: .1em; } }
+
+/* Getting to Bend: animated travel scene header (only this page uses .ph-travel) */
+.ph-travel.ph-scene-hd { background: linear-gradient(180deg, #1c2c78 0%, #6e55b4 36%, #ff9a78 76%, #ffd59a 100%); --stroke: #14194f; }
+.ph-travel .gb-glow { transform-box: fill-box; transform-origin: 50% 50%; animation: gb-breathe 7s ease-in-out infinite alternate; }
+.ph-travel .gb-cloud { animation: gb-cloud linear infinite; }
+.ph-travel .gb-dash { animation: gb-dash 1.8s linear infinite; }
+.ph-travel .gb-note { transform-box: fill-box; opacity: 0; animation: gb-note 8s ease-in infinite; }
+@keyframes gb-breathe { from { transform: scale(.94); opacity: .8; } to { transform: scale(1.08); opacity: 1; } }
+@keyframes gb-cloud { from { transform: translateX(-140px); } to { transform: translateX(140px); } }
+@keyframes gb-dash { to { stroke-dashoffset: -22; } }
+@keyframes gb-note { 0% { transform: translate(0,0) rotate(-6deg); opacity: 0; } 14% { opacity: .95; } 70% { opacity: .6; } 100% { transform: translate(18px,-120px) rotate(10deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .ph-travel .gb-note { opacity: .0; } }
